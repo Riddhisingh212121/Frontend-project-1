@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "Frontend-project-1",
+			"path": "../ruii/Frontend-project-1"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "gitdemo"
+	}
+}
